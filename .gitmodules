@@ -10,3 +10,6 @@
 [submodule "mplabx-xc8-pic18f25k83_leds-multiplexing-outputs"]
 	path = mplabx-xc8-pic18f25k83_leds-multiplexing-outputs
 	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k83_leds-multiplexing-outputs.git
+[submodule "mplabx-xc8-pic18f25k83_adc-basic-onoff-leds"]
+	path = mplabx-xc8-pic18f25k83_adc-basic-onoff-leds
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k83_adc-basic-onoff-leds.git
