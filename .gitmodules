@@ -13,3 +13,6 @@
 [submodule "mplabx-xc8-pic18f25k83_adc-basic-onoff-leds"]
 	path = mplabx-xc8-pic18f25k83_adc-basic-onoff-leds
 	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k83_adc-basic-onoff-leds.git
+[submodule "mplabx-xc8-pic18f25k83_adc-basic-read-potentiometer"]
+	path = mplabx-xc8-pic18f25k83_adc-basic-read-potentiometer
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k83_adc-basic-read-potentiometer.git
