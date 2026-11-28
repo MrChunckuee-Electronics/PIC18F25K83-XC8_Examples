@@ -16,3 +16,6 @@
 [submodule "mplabx-xc8-pic18f25k83_adc-basic-read-potentiometer"]
 	path = mplabx-xc8-pic18f25k83_adc-basic-read-potentiometer
 	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k83_adc-basic-read-potentiometer.git
+[submodule "mplabx-xc8-pic18f25k83_voltmeter-0to35volts"]
+	path = mplabx-xc8-pic18f25k83_voltmeter-0to35volts
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k83_voltmeter-0to35volts.git
