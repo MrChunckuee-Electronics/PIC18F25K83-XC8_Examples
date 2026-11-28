@@ -1,0 +1,3 @@
+[submodule "mplabx-xc8-pic18f25k83_io-leds-sequence"]
+	path = mplabx-xc8-pic18f25k83_io-leds-sequence
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k83_io-leds-sequence.git
