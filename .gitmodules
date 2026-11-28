@@ -19,3 +19,6 @@
 [submodule "mplabx-xc8-pic18f25k83_voltmeter-0to35volts"]
 	path = mplabx-xc8-pic18f25k83_voltmeter-0to35volts
 	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k83_voltmeter-0to35volts.git
+[submodule "mplabx-xc8-pic18f25k83_pec11r-rotary-encoder"]
+	path = mplabx-xc8-pic18f25k83_pec11r-rotary-encoder
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k83_pec11r-rotary-encoder.git
