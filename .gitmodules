@@ -7,3 +7,6 @@
 [submodule "mplabx-xc8-pic18f25k83_tmr0-ivt-interrupt"]
 	path = mplabx-xc8-pic18f25k83_tmr0-ivt-interrupt
 	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k83_tmr0-ivt-interrupt.git
+[submodule "mplabx-xc8-pic18f25k83_leds-multiplexing-outputs"]
+	path = mplabx-xc8-pic18f25k83_leds-multiplexing-outputs
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k83_leds-multiplexing-outputs.git
